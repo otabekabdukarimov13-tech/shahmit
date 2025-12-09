@@ -1,0 +1,132 @@
+:root {
+    --rang: rgb(0, 0, 0);
+    --victus: rgb(255, 255, 255);
+
+}
+
+.box1{
+background: var(--rang);
+height: 10vh;
+width: 10vh;
+text-align: center;
+}
+
+.box2{
+background: var(--victus);
+height: 10vh;
+width: 10vh;
+display: flex;
+}
+
+.box3{
+background: var(--rang);
+height: 10vh;
+width: 10vh;
+text-align: center;
+}
+
+.box4{
+background: var(--victus);
+height: 10vh;
+width: 10vh;
+display: flex;
+}
+
+.box5{
+background: var(--rang);
+height: 10vh;
+width: 10vh;
+text-align: center;
+}
+
+.box6{
+background: var(--victus);
+height: 10vh;
+width: 10vh;
+display: flex;
+}
+
+.box7{
+background: var(--rang);
+height: 10vh;
+width: 10vh;
+text-align: center;
+}
+
+.box8{
+background: var(--victus);
+height: 10vh;
+width: 10vh;
+display: flex;
+}
+
+.box{
+    display: flex;
+}
+
+.box17{
+    display: flex;
+}
+
+.box9{
+    background: var(--victus);
+    height: 10vh;
+width: 10vh;
+display: flex;
+}
+
+.box10{
+background: var(--rang);
+height: 10vh;
+width: 10vh;
+display: flex;
+}
+
+.box11{
+    background: var(--victus);
+    height: 10vh;
+width: 10vh;
+display: flex;
+}
+
+.box12{
+background: var(--rang);
+height: 10vh;
+width: 10vh;
+display: flex;
+}
+
+.box13{
+    background: var(--victus);
+    height: 10vh;
+width: 10vh;
+display: flex;
+}
+
+.box14{
+background: var(--rang);
+height: 10vh;
+width: 10vh;
+display: flex;
+}
+
+.box15{
+    background: var(--victus);
+    height: 10vh;
+width: 10vh;
+display: flex;
+}
+
+.box16{
+background: var(--rang);
+height: 10vh;
+width: 10vh;
+display: flex;
+}
+
+.box18{
+background: var(--rang);
+height: 10vh;
+width: 10vh;
+display: flex;
+}
